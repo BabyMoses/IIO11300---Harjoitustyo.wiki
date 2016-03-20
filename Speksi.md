@@ -8,3 +8,4 @@ Ohjelma tulee oikeaan käyttöön, sillä parikin kaveria streamaa kyseisessä p
 
 ## Toiminnot
 
+![](http://i.imgur.com/ffp60cM.png)
