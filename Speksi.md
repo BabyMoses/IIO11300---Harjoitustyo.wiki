@@ -14,7 +14,7 @@ Ohjelma tulee oikeaan käyttöön, sillä parikin kaveria streamaa kyseisessä p
 
 3-kerros arkkitehtuuri (tietovarastoon kirjoittaminen ei välttämättä tarpeen)
 
-http://i.imgur.com/gjThkdP.png
+![](http://i.imgur.com/gjThkdP.png)
 
 ### Twitch API
 Twitch.tv:n chatti on IRC-pohjainen ja se myös vaatii aina käyttäjän, että chattiin voi jotain kirjoittaa. Twitch API:in tarvitaan oma authentication key, sille käyttäjälle, jolla API:a halutaan käyttää.
@@ -25,4 +25,4 @@ GUI tulee olemaan todella karsittu, sillä botin pääasiallinen tehtävä on va
 
 Hyvin karkea GUI mockup:
 
-http://i.imgur.com/OiBAf8a.png
+![](http://i.imgur.com/OiBAf8a.png)
