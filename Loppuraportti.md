@@ -22,9 +22,10 @@ App.conf tiedostoon täytyy määrittää:
 ## Toteuttamatta jääneet toiminnalliset vaatimukset
 * **Mahdollinen** tietovaraston käyttö botin toiminnoissa jäi toteuttamatta
 
-## Ei-toiminnalliset vaatimukset
-* Toimiva Twitch-käyttäjä ja sille OAuth salasana
-* Internet-yhteys
+## Toteutetut Ei-toiminnalliset vaatimukset
+* Chattiin yhdistys toimii, vaikka stream olisi "offline"
+* Botti ei puuroudu, vaikka komentoja tulisi jatkuvana spämminä
+* Chatti kulkee, vaikkei botti olisi päällä
 
 # 3. Kuvankaappaukset
 
