@@ -8,7 +8,7 @@
 App.conf tiedostoon täytyy määrittää:
 * Haluttu Twitch-käyttäjä kohtaan "Username"
 * Chattihuoneen nimi kohtaan "Channel"
-* Oauth avaimen tiedostopolku tekstitiedostona esim. c:\txt\password.txt
+* Oauth avaimen tiedostopolku tekstitiedostona esim. c:\txt\password.txt kohtaan "Path"
 
 # 2. Tietoa ohjelmasta
 
